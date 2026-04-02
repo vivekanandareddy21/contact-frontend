@@ -98,7 +98,7 @@ function Dashboard() {
       .includes(search.toLowerCase());
 
     const matchesGroup =
-      group === "All" || c.groupName === group;
+      group === "All" || c.category === group;
 
     return matchesSearch && matchesGroup;
   });

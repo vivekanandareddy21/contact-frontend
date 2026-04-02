@@ -12,7 +12,7 @@ function EditContact() {
     email: "",
     phone: "",
     address: "",
-    groupName: "Friends",
+    category: "Friends",
     imageUrl: ""
   });
 
@@ -116,8 +116,8 @@ function EditContact() {
         />
 
         <select
-          name="groupName"
-          value={contact.groupName}
+          name="category"
+          value={contact.category}
           onChange={handleChange}
         >
           <option>Friends</option>

@@ -71,7 +71,7 @@ function ContactProfile() {
 
         <div className="detail-item">
           <span>Group</span>
-          <p>{contact.groupName || "None"}</p>
+          <p>{contact.category || "None"}</p>
         </div>
 
       </div>

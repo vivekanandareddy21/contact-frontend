@@ -9,7 +9,7 @@ function AddContact() {
     email: "",
     phone: "",
     address: "",
-    groupName: "Friends",
+    category: "Friends",
     imageUrl: ""
   });
 
@@ -96,7 +96,7 @@ function AddContact() {
         <input name="email" placeholder="Email" onChange={handleChange} />
         <input name="address" placeholder="Address" onChange={handleChange} />
 
-        <select name="groupName" onChange={handleChange}>
+        <select name="category" onChange={handleChange}>
           <option>Friends</option>
           <option>Family</option>
           <option>Work</option>
