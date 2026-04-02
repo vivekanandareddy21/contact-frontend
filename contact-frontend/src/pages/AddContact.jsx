@@ -16,7 +16,7 @@ function AddContact() {
   const [preview, setPreview] = useState(null);
   const navigate = useNavigate();
 
-  const user = localStorage.getItem("user");
+  const userEmail = localStorage.getItem("userEmail");
 
   const handleChange = (e) => {
     setContact({ ...contact, [e.target.name]: e.target.value });
@@ -52,7 +52,7 @@ function AddContact() {
     try {
       await addContact({
         ...contact,
-        userEmail: user   // 🔥 IMPORTANT FIX
+        userEmail: userEmail   // 🔥 IMPORTANT FIX
       });
 
       navigate("/");

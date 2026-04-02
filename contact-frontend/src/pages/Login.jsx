@@ -26,7 +26,7 @@ function Login() {
       const res = await loginUser(data);
 
       // ✅ Save logged user
-      localStorage.setItem("user", res.data.email);
+      localStorage.setItem("userEmail", res.data.email);
 
       navigate("/");
 
